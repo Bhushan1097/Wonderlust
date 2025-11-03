@@ -1,0 +1,462 @@
+/* General Navbar Styling */
+
+body{
+
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+.navbar {
+    background-color: white; /* Airbnb-like clean white background */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for elevation */
+    padding: 10px 20px;
+    border-bottom: 1px solid #eaeaea; /* Light border at the bottom */
+}
+
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif; /* Modern, clean font */
+    font-size: 24px; /* Slightly larger for visibility */
+    font-weight: bold; 
+    color: #FF385C; /* Airbnb’s signature pink-red color */
+    text-decoration: none;
+}
+
+.navbar-brand:hover {
+    color: #D90429; /* Slightly darker on hover */
+    text-decoration: none;
+}
+
+.navbar-toggler {
+    border: none; /* Remove border around the toggler */
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    width: 1.5em; /* Adjust size */
+    height: 1.5em;
+}
+
+.navbar-nav .nav-item {
+    margin-left: 10px; /* Add some spacing between items */
+}
+
+.navbar-nav .nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 500; /* Slightly bold */
+    color: #333333; /* Neutral dark gray */
+    padding: 8px 12px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FF385C; /* Airbnb pink-red for hover effect */
+    background-color: rgba(255, 56, 92, 0.1); /* Light pink background */
+    border-radius: 5px;
+}
+
+.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* Responsive Design Tweaks */
+@media (max-width: 768px) {
+    .navbar-nav .nav-item {
+        margin-left: 0;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 15px;
+        text-align: center;
+    }
+}
+
+
+/* Footer Styles */
+.f-info-socials,
+.f-info-brand,
+.f-info-links
+{
+    text-align: center;
+    justify-content: center;
+    padding: 0.5rem;
+    width: 100%;
+}
+.f-info-socials i {
+    color: #757575; /* Neutral gray for social icons */
+    font-size: 2rem; /* Make icons slightly larger */
+    margin-right: 0.5rem; /* Spacing between icons */
+    transition: color 0.3s ease; /* Smooth hover effect */
+    cursor: pointer;
+}
+
+.f-info-socials i:hover {
+    color: #FF385C; /* Airbnb's signature pink on hover */
+}
+
+
+.f-info-brand h3 {
+    font-size: 16px; /* Slightly larger for branding text */
+    font-weight: 1000; /* Medium weight */
+    color: #333333; /* Dark gray for better readability */
+    margin: 0;
+}
+
+.f-info-links a {
+    text-decoration: none; /* Remove underline */
+    color: #757575; /* Neutral gray for links */
+    margin-right: 1.2rem; /* Spacing between links */
+    transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+.f-info-links a:hover {
+    color: #FF385C; /* Highlighted pink on hover */
+}
+
+.f-info-links a:last-child {
+    margin-right: 0; /* Remove margin for the last link */
+}
+
+footer {
+    background-color: #f7f7f7; /* Light gray background, similar to Airbnb's */
+    border-top: 1px solid #eaeaea; /* Subtle border on top */
+    padding: 20px 0; /* Spacing above and below */
+    font-family: 'Montserrat', sans-serif; /* Clean, modern font */
+    font-size: 14px; /* Small but readable text */
+}
+
+.f-info {
+    display: flex;
+    justify-content: space-between; /* Spread content evenly */
+    align-items: center; /* Center items vertically */
+    max-width: 1200px; /* Align with the site's content width */
+    margin: 0 auto; /* Center the footer content */
+    padding: 0 20px; /* Add horizontal padding */
+    flex-wrap: wrap; /* Adjust layout for smaller screens */
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .f-info {
+        flex-direction: column; /* Stack items vertically */
+        text-align: center; /* Center-align text */
+    }
+
+    .f-info-socials {
+        margin-bottom: 10px; /* Add spacing between sections */
+    }
+
+    .f-info-links {
+        margin-top: 10px; /* Add spacing between sections */
+    }
+}
+
+/* Card styling */
+
+.card-img-overlay{
+opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+
+}
+
+.listing-links{
+    text-decoration: none;
+}
+
+/*Create new listing style */
+
+.container {
+    max-width: 600px; /* Set a max width for a clean centered look */
+    margin: 0 auto; /* Center the container */
+    background-color: #fff; /* White background for a clean design */
+    border: 1px solid #eaeaea; /* Subtle border for separation */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for elevation */
+    padding: 20px 30px; /* Add padding for spacing */
+}
+
+/* Heading Styling */
+h3 {
+    font-family: 'Montserrat', sans-serif; /* Clean, modern font */
+    font-size: 24px; /* Slightly larger size for visibility */
+    font-weight: 600; /* Medium boldness */
+    color: #333; /* Neutral dark color */
+    text-align: center; /* Center-align heading */
+    margin-bottom: 20px; /* Add spacing below */
+}
+
+/* Label Styling */
+.form-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Input Field Styling */
+.form-control {
+    border: 1px solid #dcdcdc; /* Subtle border */
+    border-radius: 5px; /* Rounded corners */
+    padding: 10px; /* Padding inside the input */
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease; /* Smooth transitions */
+    box-shadow: none; /* Remove default shadows */
+}
+
+.form-control:focus {
+    border-color: #FF385C; /* Airbnb's signature pink-red */
+    box-shadow: 0 0 5px rgba(255, 56, 92, 0.5); /* Highlight effect */
+    outline: none;
+}
+
+/* Button Styling */
+.btn-primary {
+    background-color: #FF385C !important; /* Airbnb pink-red */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 10px 15px;
+    width: 100%; /* Full-width button */
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #D90429; /* Slightly darker on hover */
+    box-shadow: 0 4px 10px rgba(217, 4, 41, 0.3); /* Shadow effect on hover */
+}
+
+/* Airbnb-Like Spacing */
+.mb-3 {
+    margin-bottom: 20px; /* Add consistent spacing between form groups */
+}
+
+.mr-3 {
+    margin-right: 20px; /* Add consistent spacing between form groups */
+}
+
+.ml-3 {
+    margin-left: 20px; /* Add consistent spacing between form groups */
+}
+
+/* Airbnb-Inspired Container for Mobile */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px; /* Reduce padding for smaller screens */
+    }
+
+    h3 {
+        font-size: 20px; /* Adjust heading size for mobile */
+    }
+
+    .form-control {
+        font-size: 13px; /* Slightly smaller inputs for mobile */
+    }
+
+    .btn-primary {
+        font-size: 14px; /* Adjust button size for mobile */
+    }
+}
+
+
+/* Styling for edit listings */
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px 30px;
+}
+
+/* Heading Styling */
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Label Styling */
+.form-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Input Field Styling */
+.form-control {
+    border: 1px solid #dcdcdc;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.form-control:focus {
+    border-color: #FF385C;
+    box-shadow: 0 0 5px rgba(255, 56, 92, 0.5);
+    outline: none;
+}
+
+/* Button Styling */
+.btn-primary {
+    background-color: #FF385C;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 10px 15px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #D90429;
+    box-shadow: 0 4px 10px rgba(217, 4, 41, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .form-control {
+        font-size: 13px;
+    }
+
+    .btn-primary {
+        font-size: 14px;
+    }
+}
+
+/* style for show listings info */
+
+/* General Container Styling */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+/* Header Styling */
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color:  #D90429 !important;
+}
+
+/* Card Styling */
+.card {
+
+    border: 1px solid #eaeaea;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding:20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.card-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.card-body p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Buttons Styling */
+.btn-outline-primary {
+    color:  #D90429 !important;
+    border: 1px solid  #D90429 !important;
+    background-color: transparent;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+    color: #ffffff !important;
+    background-color: #D90429 !important;
+    border-color: #D90429 !important;
+}
+
+.btn-outline-danger {
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    background-color: transparent;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-danger:hover {
+    color: #ffffff;
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 250px;
+    }
+
+    .btn-lg {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .d-flex {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

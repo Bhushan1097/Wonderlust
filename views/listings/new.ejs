@@ -1,0 +1,63 @@
+<% layout("/layouts/boilerplate.ejs") %>
+<div class="container mt-5">
+    <h3 class="mb-4">Create New Listing Here</h3>
+    <form novalidate class="row g-3 needs-validation" method="post" action="/listings">
+        <div class="mb-3">
+            <label for="title" class="form-label">Title:</label>
+            <input type="text" id="title" class="form-control" placeholder="enter title" name="listing[title]" required>
+            <div class="invalid-feedback"> please enter title</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="description" class="form-label">Description:</label>
+            <input type="text" id="description" class="form-control" placeholder="Enter description" name="listing[description]" required>
+            <div class="invalid-feedback"> please enter discription</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="image" class="form-label">Image:</label>
+            <input type="text" id="image" class="form-control" placeholder="add image link" name="listing[image]">
+        </div>
+
+        <div class="mb-3">
+            <label for="price" class="form-label">Price:</label>
+            <input type="number" id="price" class="form-control" placeholder="enter price" name="listing[price]" required>
+            <div class="invalid-feedback"> please enter valid price</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="location" class="form-label">Location:</label>
+            <input type="text" id="location" class="form-control" placeholder="enter location" name="listing[location]" required>
+            <div class="invalid-feedback"> please enter location</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="country" class="form-label">Country:</label>
+            <input type="text" id="country" class="form-control" placeholder="enter country" name="listing[country]" required>
+            <div class="invalid-feedback"> please enter contry</div>
+        </div>
+
+        <button type="submit" class="btn btn-outline-danger btn-lg ">Create</button>
+    </form>
+</div>
+<script>
+    // Example starter JavaScript for disabling form submissions if there are invalid fields
+(() => {
+  'use strict'
+
+  // Fetch all the forms we want to apply custom Bootstrap validation styles to
+  const forms = document.querySelectorAll('.needs-validation')
+
+  // Loop over them and prevent submission
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      }
+
+      form.classList.add('was-validated')
+    }, false)
+  })
+})()
+</script>
